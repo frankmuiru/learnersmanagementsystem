@@ -1,0 +1,94 @@
+/* Basic styling and body font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+}
+.nav-link {
+    font-weight: 500;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://via.placeholder.com/1500x800') no-repeat center center/cover;
+    color: white;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+/* Cards */
+.card {
+    border-radius: 1rem;
+    transition: transform 0.3s ease-in-out;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Forms */
+.form-container {
+    max-width: 500px;
+    margin: 3rem auto;
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    background-color: white;
+}
+
+/* Dashboard Sidebar */
+#sidebarMenu {
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    background-color: #403435;
+    padding-top: 56px;
+    transition: transform 0.3s ease-in-out;
+}
+@media (max-width: 768px) {
+    #sidebarMenu {
+        transform: translateX(-100%);
+    }
+    #sidebarMenu.show {
+        transform: translateX(0);
+    }
+}
+.sidebar-link {
+    color: #adb5bd;
+    font-weight: 500;
+}
+.sidebar-link.active, .sidebar-link:hover {
+    color: white;
+    background-color: #495057;
+}
+
+/* Course Grid */
+#course-grid .course-card {
+    cursor: pointer;
+}
+
+/* Progress bar animation */
+.progress-bar-animated {
+    animation: progress-animation 1s ease-in-out forwards;
+}
+
+@keyframes progress-animation {
+    from {
+        width: 0%;
+    }
+    to {
+        width: var(--progress-width);
+    }
+}
